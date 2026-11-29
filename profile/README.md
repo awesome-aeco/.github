@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://awesome-aeco.github.io/Awesome-AECO/">
+  <a href="https://awesome-aeco.org/awesome/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/brand/logo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/brand/logo-light.svg">
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/awesome-aeco/Awesome-AECO">Browse the List</a> ·
-  <a href="https://awesome-aeco.github.io/Awesome-AECO/">Web Directory</a> ·
+  <a href="https://awesome-aeco.org/awesome/">Web Directory</a> ·
   <a href="https://github.com/awesome-aeco/Awesome-AECO/blob/main/contributing.md">Contribute</a> ·
   <a href="https://github.com/awesome-aeco/Awesome-AECO/blob/main/brand/README.md">Brand Kit</a>
 </p>
@@ -23,7 +23,7 @@
 
 ### What We Maintain
 
-- **[Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO)** — 200+ curated open-source tools across BIM & IFC, CAD, Revit extensions, simulation & FEA, energy & sustainability, parametric design, digital twins, GIS, AI/MCP agents, and cost estimation.
+- **[Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO)** — 240+ curated open-source tools across BIM & IFC, CAD, Revit extensions, simulation & FEA, energy & sustainability, parametric design, digital twins, GIS, AI/MCP agents, and cost estimation.
 - **Machine-Readable & AI-Ready** — Structured Markdown, build-time `ItemList` / `FAQPage` JSON-LD, [`llms.txt`](https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/llms.txt), and [`AGENTS.md`](https://github.com/awesome-aeco/Awesome-AECO/blob/main/AGENTS.md) for AI-assisted contributions.
 
 ### Contributing
