@@ -15,16 +15,28 @@
 <p align="center">
   <a href="https://github.com/awesome-aeco/Awesome-AECO">Browse the List</a> ·
   <a href="https://awesome-aeco.org/awesome/">Web Directory</a> ·
+  <a href="https://awesome-aeco.org/samples/">Sample Files</a> ·
+  <a href="https://awesome-aeco.org/ai/">MCP &amp; AI</a> ·
   <a href="https://github.com/awesome-aeco/Awesome-AECO/blob/main/contributing.md">Contribute</a> ·
-  <a href="https://github.com/awesome-aeco/Awesome-AECO/blob/main/brand/README.md">Brand Kit</a>
+  <a href="https://awesome-aeco.org/brand/">Brand Kit</a>
+</p>
+
+<p align="center">
+  <a href="https://awesomeaeco.substack.com">Newsletter (Substack)</a> ·
+  <a href="https://www.linkedin.com/company/awesome-aeco">LinkedIn</a> ·
+  <a href="https://x.com/Awesome_AECO">X (@Awesome_AECO)</a> ·
+  <a href="https://bsky.app/profile/awesome-aeco.org">Bluesky (@awesome-aeco.org)</a> ·
+  <a href="https://www.youtube.com/@Awesome-AECO">YouTube (@Awesome-AECO)</a>
 </p>
 
 ---
 
 ### What We Maintain
 
-- **[Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO)** — 240+ curated open-source tools across BIM & IFC, CAD, Revit extensions, simulation & FEA, energy & sustainability, parametric design, digital twins, GIS, AI/MCP agents, and cost estimation.
-- **Machine-Readable & AI-Ready** — Structured Markdown, build-time `ItemList` / `FAQPage` JSON-LD, [`llms.txt`](https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/llms.txt), and [`AGENTS.md`](https://github.com/awesome-aeco/Awesome-AECO/blob/main/AGENTS.md) for AI-assisted contributions.
+- **[Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO)** — 240+ curated open-source tools across BIM & IFC, CAD, Revit extensions, simulation & FEA, energy & sustainability, parametric design, digital twins, GIS, AI/MCP agents, cost estimation, and sample BIM datasets.
+- **[awesome-aeco.org](https://github.com/awesome-aeco/awesome-aeco.github.io)** — Searchable directory, weekly movers & RSS feed, open-standards explanations (`/learn/`), comparison guides (`/guides/`), and checksum-verified sample files (`/samples/`).
+- **[awesome-aeco-mcp](https://github.com/awesome-aeco/awesome-aeco-mcp)** — Hosted (`https://mcp.awesome-aeco.org/mcp`) and stdio (`npx -y awesome-aeco-mcp`) Model Context Protocol server plus installable Agent Skills so AI coding agents check existing AECO libraries before building from scratch.
+- **Machine-Readable & AI-Ready** — Structured Markdown, enriched [`catalog.json`](https://awesome-aeco.org/data/catalog.json) & [`samples.json`](https://awesome-aeco.org/data/samples.json), [`llms.txt`](https://awesome-aeco.org/llms.txt), and [`AGENTS.md`](https://github.com/awesome-aeco/Awesome-AECO/blob/main/AGENTS.md).
 
 ### Contributing
 
