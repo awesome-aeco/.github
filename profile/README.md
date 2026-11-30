@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>Curated open-source resources, tools, and standards for Architecture, Engineering, Construction &amp; Operations (AECO).</strong>
+  <strong>Curated open-source tools for Architecture, Engineering, Construction &amp; Operations (AECO).</strong>
 </p>
 
 <p align="center">
