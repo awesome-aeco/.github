@@ -36,6 +36,7 @@
 - **[Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO)** — 240+ curated open-source tools across BIM & IFC, CAD, Revit extensions, simulation & FEA, energy & sustainability, parametric design, digital twins, GIS, AI/MCP agents, cost estimation, and sample BIM datasets.
 - **[awesome-aeco.org](https://github.com/awesome-aeco/awesome-aeco.github.io)** — Searchable directory, weekly movers & RSS feed, open-standards explanations (`/learn/`), comparison guides (`/guides/`), and checksum-verified sample files (`/samples/`).
 - **[awesome-aeco-mcp](https://github.com/awesome-aeco/awesome-aeco-mcp)** — Hosted (`https://mcp.awesome-aeco.org/mcp`) and stdio (`npx -y awesome-aeco-mcp`) Model Context Protocol server plus installable Agent Skills so AI coding agents check existing AECO libraries before building from scratch.
+- **[awesome-aeco-template](https://github.com/awesome-aeco/awesome-aeco-template)** — Production-ready Python 3.12+ (`uv` + Astral multi-stage Docker) GitHub template repository with optional extras for `IfcOpenShell`, `PyP6Xer`, and MCP servers.
 - **Machine-Readable & AI-Ready** — Structured Markdown, enriched [`catalog.json`](https://awesome-aeco.org/data/catalog.json) & [`samples.json`](https://awesome-aeco.org/data/samples.json), [`llms.txt`](https://awesome-aeco.org/llms.txt), and [`AGENTS.md`](https://github.com/awesome-aeco/Awesome-AECO/blob/main/AGENTS.md).
 
 ### Contributing
